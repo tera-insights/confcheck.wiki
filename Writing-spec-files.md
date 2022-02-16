@@ -53,8 +53,24 @@ The following fields must be specified to describe properties:
 
 Simple types are specified as a `string` value for the field `type`. Supported types are:
 
-* `string`: Simple string, with no restrictions
-* `boolean`: `true
+* Strings:
+  - `string`: Simple string, with no restrictions
+  - `string[m]`: string with at most `m` characters
+  - `string[n:m]`: string with at least `n` and at most `m` characters
+* `boolean`: `true` or `false`
+* URIs
+  - `uri`: simple URI of the form `...`
+  - `uri<mongo>`: MongoDB URI of the form: `...`
+  - `uri<livirt>`:
+  - `uri<https>`: Secure URI of the form: 
+* Files
+  - `file`: simple file path
+  - `file<user>`: simple file path owned by the specified user
+  - `file<user:rwx>`: file that is accessible by the user with permissions specified. Permissions can be specified using one of the following:
+    * Octal: `0333`
+    * FIXME
+* Regular expressions: `regex<..>`
+
 
 
 ### Complex types

@@ -6,10 +6,10 @@ Each spec file must contain a metadata section that provides information needed 
 
 Fields:
 * `format`: 
-  - `json`: JSON format (add link)
-  - `toml`: TOML format
-  - `yaml`: YAML format
-  - `???`: 
+  - `json`: JSON format - https://www.json.org/json-en.html
+  - `toml`: TOML format - https://toml.io/en/
+  - `yaml`: YAML format - https://yaml.org/
+  - `PureConfig`: SCALA file configuration format - https://pureconfig.github.io/
 
 ## Specifying structure
 
@@ -54,6 +54,7 @@ The following fields must be specified to describe properties:
 Simple types are specified as a `string` value for the field `type`. Supported types are:
 
 * `string`: Simple string, with no restrictions
+* `boolean`: `true
 
 
-### Comples types
+### Complex types

@@ -57,18 +57,23 @@ Simple types are specified as a `string` value for the field `type`. Supported t
   - `string`: Simple string, with no restrictions
   - `string[m]`: string with at most `m` characters
   - `string[n:m]`: string with at least `n` and at most `m` characters
+  - `[]string`: array of string values
 * `boolean`: `true` or `false`
+* `switch`: `on` or `off`
+* Integers:
+  - `int`: Simple integer value, with no restrictions
+  - `int[n:m]`: `n` to `m` int value 
 * URIs
-  - `uri`: simple URI of the form `...`
-  - `uri<mongo>`: MongoDB URI of the form: `...`
-  - `uri<livirt>`:
-  - `uri<https>`: Secure URI of the form: 
+  - `uri`: simple URI of the form `path ["?" query] ["#" fragment]`
+  - `uri<mongo>`: MongoDB URI of the form: `mongodb://[username:password@]host1[:port1][,...hostN[:portN]][/[defaultauthdb][?options]]`
+  - `uri<libvirt>`:
+  - `uri<https>`: Secure URI of the form: `https ":" ["//" authority] path ["?" query] ["#" fragment]`
 * Files
   - `file`: simple file path
   - `file<user>`: simple file path owned by the specified user
   - `file<user:rwx>`: file that is accessible by the user with permissions specified. Permissions can be specified using one of the following:
-    * Octal: `0333`
-    * FIXME
+    * Absolute: e.g. `0333`
+    * Symbolic: e.g. `r-x` - https://docs.oracle.com/cd/E19504-01/802-5750/6i9g464pv/index.html
 * Regular expressions: `regex<..>`
 
 

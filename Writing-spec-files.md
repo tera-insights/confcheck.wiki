@@ -1,5 +1,16 @@
 This is a detailed reference on how to write `.spec.toml` files to specify how `confcheck` will verify specific configuration files.
 
+## Metadata
+
+Each spec file must contain a metadata section that provides information needed to understand the configuration files processed.
+
+Fields:
+* `format`: 
+  - `json`: JSON format (add link)
+  - `toml`: TOML format
+  - `yaml`: YAML format
+  - `???`: 
+
 ## Specifying structure
 
 The main idea in specifying structure is to mimic the tree-line structure in the configuration file in the `.spec.toml` file. 

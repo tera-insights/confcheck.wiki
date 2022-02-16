@@ -74,12 +74,20 @@ Simple types are specified as a `string` value for the field `type`. Supported t
   - `file<user:rwx>`: file that is accessible by the user with permissions specified. Permissions can be specified using one of the following:
     * Absolute: e.g. `0333`
     * Symbolic: e.g. `r-x` - https://docs.oracle.com/cd/E19504-01/802-5750/6i9g464pv/index.html
-*Duration
+* Directory
+  - `dir`: simple directory path
+  - `dir<user>`: directory owned by the specified user
+  - `dir<user:rwx>`: directory whose contents are accessible by the user with permissions specified. Permissions can be specified using one of the following:
+    * Absolute: e.g. `0333`
+    * Symbolic: e.g. `r-x` - https://docs.oracle.com/cd/E19504-01/802-5750/6i9g464pv/index.html
+* Duration
   - `duration<unit>`: specify time aligned with the unit specified.
 * Regular expressions: `regex<..>`
   - `regex<..>`: Validating against the regex specified  
   - `regex<ipv4>`: Validating against `(([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])\\.){3}([0-9]|[1-9][0-9]|1[0-9][0-9]|2[0-4][0-9]|25[0-5])`
   - `regex<ipv6>`: Validating against `((([0-9a-fA-F]){1,4})\\:){7}([0-9a-fA-F]){1,4}`
+* Size
+  - `size<unit>`: Size demarcation in terms of the unit specified
 
 
 

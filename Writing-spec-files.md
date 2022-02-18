@@ -9,7 +9,7 @@ Fields:
   - `json`: JSON format - https://www.json.org/json-en.html
   - `toml`: TOML format - https://toml.io/en/
   - `yaml`: YAML format - https://yaml.org/
-  - `Typesafe config`: SCALA file configuration format - https://pureconfig.github.io/
+  - `Typesafe config`- https://github.com/lightbend/config
 
 ## Specifying structure
 
